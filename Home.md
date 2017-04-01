@@ -7,7 +7,7 @@ Welcome to the WebGIS wiki!
     - 前端 数据结构 的详细介绍
     - 后端 数据结构 的详细介绍
     - MySQL&Mongo 数据结构 的详细介绍
-    - Controller层 接口信息 的详细介绍
+    - Web 接口信息 的详细介绍
     - DB 接口信息 的详细介绍
     - ...
 
