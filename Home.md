@@ -1,3 +1,5 @@
 Welcome to the WebGIS wiki!
 ---
 1. [数据库链接信息](https://github.com/Lab409-SSE-Tongji/WebGIS-RearEnd/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E9%93%BE%E6%8E%A5%E4%BF%A1%E6%81%AF)
+
+1. [数据库数据结构](https://github.com/Lab409-SSE-Tongji/WebGIS-BackEnd/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84)
