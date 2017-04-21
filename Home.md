@@ -5,3 +5,5 @@ Welcome to the WebGIS wiki!
 1. [数据库数据结构](https://github.com/Lab409-SSE-Tongji/WebGIS-BackEnd/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84)
 
 1. [LayerController接口](https://github.com/Lab409-SSE-Tongji/WebGIS-BackEnd/wiki/LayerController-%E6%8E%A5%E5%8F%A3)
+
+1. [MapController接口](https://github.com/Lab409-SSE-Tongji/WebGIS-BackEnd/wiki/MapController-%E6%8E%A5%E5%8F%A3)
