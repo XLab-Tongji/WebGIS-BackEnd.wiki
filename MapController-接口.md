@@ -22,7 +22,7 @@
   * Param: 
     * @param mapId
 
-* 根据账户ID及当前文件夹ID获取所有创建地图
+* 根据账户ID及当前文件夹ID获取所有创建地图接口
   * URL: /map/maps/accountidandfolderid
   * Method: GET
   * Param: 
