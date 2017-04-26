@@ -22,7 +22,7 @@
   * Param: 
     * @param folderId
 
-* 根据用户账户及上层文件夹信息获取对应的本级文件夹
+* 根据用户账户及上层文件夹信息获取对应的本级文件夹接口
   * URL: /folder/folders/accountidandupperfolder
   * Method: GET
   * Param: 
