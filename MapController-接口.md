@@ -28,3 +28,15 @@
   * Param: 
     * @param accountId
     * @param folderId
+
+* 根据账户ID获取所有创建地图接口
+  * URL: /map/maps/accountid
+  * Method: GET
+  * Param: 
+    * @param accountId
+
+* 根据地图ID获取历史地图DATE和ID
+  * URL: /map/maps/mapid
+  * Method: GET
+  * Param: 
+    * @param mapId
