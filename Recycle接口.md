@@ -1,7 +1,7 @@
 @RequestMapping("/recycle")
 /**
-     * 项目删除添加到回收站
-     */
+* 项目删除添加到回收站
+*/
 @RequestMapping(value = "/recycles/{mapId}", method = RequestMethod.POST)
 /**
  * 获取回收站内所有地图列表
